@@ -1,4 +1,3 @@
-
 FitSClean
 
 Overview
@@ -6,7 +5,7 @@ Overview
 
 ## 📂 Project Structure
 ```
-nesarw-fitsclean/
+fitsclean/
 │── README.md                   # Project Documentation
 │── pubspec.yaml                 # Flutter dependencies
 │── lib/                         # Main Dart source code
@@ -42,8 +41,8 @@ Ensure you have the following installed:
 ### 2️⃣ Installation
 Clone the repository and install dependencies:
 ```bash
-git clone https://github.com/nesarw/nesarw-fitsclean.git
-cd nesarw-fitsclean
+git clone https://github.com/ / -fitsclean.git
+cd  -fitsclean
 flutter pub get
 ```
 
